@@ -1,5 +1,5 @@
 data = [
-{
+  {
     "JP": "ボタン",
     "VI": "Button"
   },
@@ -394,5 +394,401 @@ data = [
   {
     "JP": "「編集」ボタンは、コンテンツ管理システムで使用されます。",
     "VI": "Button 'Chỉnh sửa' được sử dụng trong hệ thống quản lý nội dung."
+  },
+  {
+    "JP": "「登録」ボタンは、フォームの入力が完了すると有効になります。",
+    "VI": "Button 'Đăng ký' sẽ được kích hoạt khi hoàn tất nhập biểu mẫu."
+  },
+  {
+    "JP": "ボタンの背景色は、テーマ設定に基づいて動的に変更されます。",
+    "VI": "Màu nền của button thay đổi động dựa trên cài đặt chủ đề."
+  },
+  {
+    "JP": "「実行」ボタンは、スクリプトの実行を開始します。",
+    "VI": "Button 'Thực thi' bắt đầu chạy đoạn mã."
+  },
+  {
+    "JP": "ボタンのホバー状態は、ユーザーインタラクションを強調します。",
+    "VI": "Trạng thái di chuột của button làm nổi bật tương tác người dùng."
+  },
+  {
+    "JP": "「キャンセル」ボタンは、操作を取り消すためのショートカットです。",
+    "VI": "Button 'Hủy' là phím tắt để hủy bỏ thao tác."
+  },
+  {
+    "JP": "ボタンの配置は、画面の解像度に応じて調整されます。",
+    "VI": "Vị trí của button được điều chỉnh dựa trên độ phân giải màn hình."
+  },
+  {
+    "JP": "「保存」ボタンを押すと、データがローカルストレージに保存されます。",
+    "VI": "Nhấn button 'Lưu' sẽ lưu dữ liệu vào bộ nhớ cục bộ."
+  },
+  {
+    "JP": "ボタンのアニメーションは、CSS keyframesで実装されています。",
+    "VI": "Hiệu ứng chuyển động của button được triển khai bằng CSS keyframes."
+  },
+  {
+    "JP": "「更新」ボタンは、ページをリフレッシュせずにデータを更新します。",
+    "VI": "Button 'Cập nhật' làm mới dữ liệu mà không cần tải lại trang."
+  },
+  {
+    "JP": "ボタンのクリックイベントは、ReactのuseStateで管理されます。",
+    "VI": "Sự kiện nhấp chuột vào button được quản lý bằng useState trong React."
+  },
+  {
+    "JP": "「削除」ボタンは、確認ポップアップを表示します。",
+    "VI": "Button 'Xóa' hiển thị cửa sổ bật lên xác nhận."
+  },
+  {
+    "JP": "ボタンのサイズは、ユーザビリティを考慮して設計されています。",
+    "VI": "Kích thước của button được thiết kế với mục tiêu tối ưu hóa tính khả dụng."
+  },
+  {
+    "JP": "「検索」ボタンは、フィルタリングされた結果をリアルタイムで表示します。",
+    "VI": "Button 'Tìm kiếm' hiển thị kết quả được lọc theo thời gian thực."
+  },
+  {
+    "JP": "ボタンのスタイルは、Tailwind CSSでカスタマイズされています。",
+    "VI": "Kiểu dáng của button được tùy chỉnh bằng Tailwind CSS."
+  },
+  {
+    "JP": "「ログイン」ボタンは、OAuth認証プロセスを開始します。",
+    "VI": "Button 'Đăng nhập' khởi động quá trình xác thực OAuth."
+  },
+  {
+    "JP": "ボタンのアイコンは、Font Awesomeライブラリから取得されます。",
+    "VI": "Biểu tượng của button được lấy từ thư viện Font Awesome."
+  },
+  {
+    "JP": "「次へ」ボタンは、フォームの次のページに遷移します。",
+    "VI": "Button 'Tiếp theo' chuyển sang trang tiếp theo của biểu mẫu."
+  },
+  {
+    "JP": "ボタンの無効化は、条件付きレンダリングで制御されます。",
+    "VI": "Việc vô hiệu hóa button được điều khiển bằng render có điều kiện."
+  },
+  {
+    "JP": "「アップロード」ボタンは、ドラッグアンドドロップ機能と統合されています。",
+    "VI": "Button 'Tải lên' được tích hợp với chức năng kéo và thả."
+  },
+  {
+    "JP": "ボタンのクリックは、サーバーへのPOSTリクエストを送信します。",
+    "VI": "Hành động nhấp vào button gửi yêu cầu POST đến máy chủ."
+  },
+  {
+    "JP": "「閉じる」ボタンは、ダイアログボックスを非表示にします。",
+    "VI": "Button 'Đóng' ẩn hộp thoại."
+  },
+  {
+    "JP": "ボタンのテキストは、アクセシビリティのために十分なコントラストが必要です。",
+    "VI": "Văn bản của button cần đủ độ tương phản để đảm bảo khả năng tiếp cận."
+  },
+  {
+    "JP": "「編集」ボタンは、データの編集モードを有効にします。",
+    "VI": "Button 'Chỉnh sửa' kích hoạt chế độ chỉnh sửa dữ liệu."
+  },
+  {
+    "JP": "ボタンのホバーエフェクトは、視覚的なフィードバックを提供します。",
+    "VI": "Hiệu ứng di chuột của button cung cấp phản hồi trực quan."
+  },
+  {
+    "JP": "「ダウンロード」ボタンは、ファイルをZIP形式で保存します。",
+    "VI": "Button 'Tải xuống' lưu tệp dưới định dạng ZIP."
+  },
+  {
+    "JP": "ボタンの配置は、グリッドレイアウトに基づいて最適化されています。",
+    "VI": "Vị trí của button được tối ưu hóa dựa trên bố cục lưới."
+  },
+  {
+    "JP": "「リセット」ボタンは、フォームの値をデフォルトに戻します。",
+    "VI": "Button 'Đặt lại' đưa các giá trị biểu mẫu về mặc định."
+  },
+  {
+    "JP": "ボタンのアニメーションは、ユーザーの注意を引きつけるために使用されます。",
+    "VI": "Hiệu ứng chuyển động của button được sử dụng để thu hút sự chú ý của người dùng."
+  },
+  {
+    "JP": "「共有」ボタンは、コンテンツをソーシャルメディアに投稿します。",
+    "VI": "Button 'Chia sẻ' đăng nội dung lên mạng xã hội."
+  },
+  {
+    "JP": "ボタンの状態は、Angularのデータバインディングで管理されます。",
+    "VI": "Trạng thái của button được quản lý bằng liên kết dữ liệu trong Angular."
+  },
+  {
+    "JP": "「確認」ボタンは、入力データの検証をトリガーします。",
+    "VI": "Button 'Xác nhận' kích hoạt việc xác minh dữ liệu nhập."
+  },
+  {
+    "JP": "ボタンのデザインは、フラットデザインの原則に従っています。",
+    "VI": "Thiết kế của button tuân theo các nguyên tắc thiết kế phẳng."
+  },
+  {
+    "JP": "「停止」ボタンは、実行中のタスクを中断します。",
+    "VI": "Button 'Dừng' tạm dừng nhiệm vụ đang chạy."
+  },
+  {
+    "JP": "ボタンのクリックは、ユーザーアクションの履歴に記録されます。",
+    "VI": "Hành động nhấp vào button được ghi lại trong lịch sử hành động người dùng."
+  },
+  {
+    "JP": "「新規作成」ボタンは、新しいプロジェクトを開始します。",
+    "VI": "Button 'Tạo mới' bắt đầu một dự án mới."
+  },
+  {
+    "JP": "ボタンのフォーカス状態は、キーボードユーザー向けに最適化されています。",
+    "VI": "Trạng thái focus của button được tối ưu hóa cho người dùng bàn phím."
+  },
+  {
+    "JP": "「インストール」ボタンは、アプリケーションのセットアップを開始します。",
+    "VI": "Button 'Cài đặt' bắt đầu thiết lập ứng dụng."
+  },
+  {
+    "JP": "ボタンのラベルは、短く明確である必要があります。",
+    "VI": "Nhãn của button cần ngắn gọn và rõ ràng."
+  },
+  {
+    "JP": "「コピー」ボタンは、選択したテキストをクリップボードにコピーします。",
+    "VI": "Button 'Sao chép' sao chép văn bản đã chọn vào bộ nhớ đệm."
+  },
+  {
+    "JP": "ボタンのサイズは、タッチデバイスでの操作を考慮して設計されています。",
+    "VI": "Kích thước của button được thiết kế với mục tiêu tối ưu cho thiết bị cảm ứng."
+  },
+  {
+    "JP": "「再試行」ボタンは、失敗した接続を再試行します。",
+    "VI": "Button 'Thử lại' thực hiện lại kết nối bị lỗi."
+  },
+  {
+    "JP": "ボタンのスタイルは、UIライブラリからインポートされています。",
+    "VI": "Kiểu dáng của button được nhập từ thư viện giao diện người dùng."
+  },
+  {
+    "JP": "「同意」ボタンは、利用規約の確認後に有効になります。",
+    "VI": "Button 'Đồng ý' được kích hoạt sau khi xem xét điều khoản sử dụng."
+  },
+  {
+    "JP": "ボタンのアニメーションは、ページのパフォーマンスに影響を与えません。",
+    "VI": "Hiệu ứng chuyển động của button không ảnh hưởng đến hiệu suất trang."
+  },
+  {
+    "JP": "「再生」ボタンは、メディアプレーヤーのコントロールに使用されます。",
+    "VI": "Button 'Phát' được sử dụng trong điều khiển trình phát đa phương tiện."
+  },
+  {
+    "JP": "ボタンのクリックは、クライアントサイドバリデーションをトリガーします。",
+    "VI": "Hành động nhấp vào button kích hoạt xác thực phía client."
+  },
+  {
+    "JP": "「全選択」ボタンは、テーブル内のすべての行を選択します。",
+    "VI": "Button 'Chọn tất cả' chọn tất cả các hàng trong bảng."
+  },
+  {
+    "JP": "ボタンのホバーエフェクトは、CSSで簡単にカスタマイズできます。",
+    "VI": "Hiệu ứng di chuột của button có thể dễ dàng tùy chỉnh bằng CSS."
+  },
+  {
+    "JP": "「エクスポート」ボタンは、データをJSON形式で保存します。",
+    "VI": "Button 'Xuất' lưu dữ liệu dưới định dạng JSON."
+  },
+  {
+    "JP": "ボタンの配置は、ユーザー体験を向上させるために最適化されています。",
+    "VI": "Vị trí của button được tối ưu hóa để cải thiện trải nghiệm người dùng."
+  },
+  {
+    "JP": "「設定」ボタンは、システム設定画面を開きます。",
+    "VI": "Button 'Cài đặt' mở màn hình cài đặt hệ thống."
+  },
+  {
+    "JP": "ボタンの状態は、Svelteのストアで管理されています。",
+    "VI": "Trạng thái của button được quản lý bằng store trong Svelte."
+  },
+  {
+    "JP": "「適用」ボタンは、選択した設定を即座に反映します。",
+    "VI": "Button 'Áp dụng' phản ánh ngay lập tức các cài đặt đã chọn."
+  },
+  {
+    "JP": "ボタンのテストは、Jestを使用して行われます。",
+    "VI": "Việc kiểm thử button được thực hiện bằng Jest."
+  },
+  {
+    "JP": "「接続」ボタンは、WebSocket接続を確立します。",
+    "VI": "Button 'Kết nối' thiết lập kết nối WebSocket."
+  },
+  {
+    "JP": "ボタンのクリックは、データベースのトランザクションを開始します。",
+    "VI": "Hành động nhấp vào button bắt đầu một giao dịch cơ sở dữ liệu."
+  },
+  {
+    "JP": "「フィルター」ボタンは、データの表示を絞り込みます。",
+    "VI": "Button 'Lọc' thu hẹp phạm vi hiển thị dữ liệu."
+  },
+  {
+    "JP": "ボタンのアニメーションは、Lottieライブラリで実装されています。",
+    "VI": "Hiệu ứng chuyển động của button được triển khai bằng thư viện Lottie."
+  },
+  {
+    "JP": "「前のページ」ボタンは、前のデータセットに移動します。",
+    "VI": "Button 'Trang trước' chuyển đến tập dữ liệu trước đó."
+  },
+  {
+    "JP": "ボタンの状態管理は、MobXを使用して行われます。",
+    "VI": "Quản lý trạng thái của button được thực hiện bằng MobX."
+  },
+  {
+    "JP": "「購入」ボタンは、支払いゲートウェイにリダイレクトします。",
+    "VI": "Button 'Mua' chuyển hướng đến cổng thanh toán."
+  },
+  {
+    "JP": "ボタンのラベルは、ユーザーのロケールに基づいて変更されます。",
+    "VI": "Nhãn của button thay đổi dựa trên ngôn ngữ của người dùng."
+  },
+  {
+    "JP": "「戻る」ボタンは、ナビゲーション履歴を遡ります。",
+    "VI": "Button 'Quay lại' điều hướng ngược lại lịch sử."
+  },
+  {
+    "JP": "ボタンのデザインは、ユーザビリティテストで検証されています。",
+    "VI": "Thiết kế của button đã được kiểm chứng qua thử nghiệm tính khả dụng."
+  },
+  {
+    "JP": "「確認済み」ボタンは、認証プロセスを完了します。",
+    "VI": "Button 'Đã xác minh' hoàn tất quá trình xác thực."
+  },
+  {
+    "JP": "ボタンのクリックは、リアルタイムでログに記録されます。",
+    "VI": "Hành động nhấp vào button được ghi lại theo thời gian thực."
+  },
+  {
+    "JP": "「キャンセル」ボタンは、進行中の操作を中止します。",
+    "VI": "Button 'Hủy' dừng thao tác đang thực hiện."
+  },
+  {
+    "JP": "ボタンの配置は、レスポンシブグリッドで最適化されています。",
+    "VI": "Vị trí của button được tối ưu hóa trong lưới đáp ứng."
+  },
+  {
+    "JP": "「送信」ボタンは、入力データの検証後に有効になります。",
+    "VI": "Button 'Gửi' được kích hoạt sau khi xác minh dữ liệu nhập."
+  },
+  {
+    "JP": "ボタンの色は、ブランドガイドラインに準拠しています。",
+    "VI": "Màu sắc của button tuân theo hướng dẫn thương hiệu."
+  },
+  {
+    "JP": "「保存」ボタンは、データをクラウドに同期します。",
+    "VI": "Button 'Lưu' đồng bộ dữ liệu lên đám mây."
+  },
+  {
+    "JP": "ボタンのレスポンスは、サーバーの負荷に依存します。",
+    "VI": "Phản hồi của button phụ thuộc vào tải của máy chủ."
+  },
+  {
+    "JP": "「更新」ボタンは、キャッシュをクリアしてデータを再取得します。",
+    "VI": "Button 'Cập nhật' xóa bộ nhớ đệm và lấy lại dữ liệu."
+  },
+  {
+    "JP": "ボタンのサイズは、タブレットデバイス向けに調整されています。",
+    "VI": "Kích thước của button được điều chỉnh cho thiết bị máy tính bảng."
+  },
+  {
+    "JP": "「検索」ボタンは、複数のフィルターを適用します。",
+    "VI": "Button 'Tìm kiếm' áp dụng nhiều bộ lọc."
+  },
+  {
+    "JP": "ボタンの状態は、Vuexで一元管理されています。",
+    "VI": "Trạng thái của button được quản lý tập trung bằng Vuex."
+  },
+  {
+    "JP": "「閉じる」ボタンは、モーダルウィンドウを閉じます。",
+    "VI": "Button 'Đóng' đóng cửa sổ modal."
+  },
+  {
+    "JP": "ボタンのデザインは、ユーザーからのフィードバックで改善されました。",
+    "VI": "Thiết kế của button được cải thiện dựa trên phản hồi người dùng."
+  },
+  {
+    "JP": "「アップロード」ボタンは、ファイルのバッチ処理をサポートします。",
+    "VI": "Button 'Tải lên' hỗ trợ xử lý hàng loạt tệp."
+  },
+  {
+    "JP": "ボタンのクリックは、イベント追跡システムに送信されます。",
+    "VI": "Hành động nhấp vào button được gửi đến hệ thống theo dõi sự kiện."
+  },
+  {
+    "JP": "「次へ」ボタンは、ワークフローの次のステージに進みます。",
+    "VI": "Button 'Tiếp theo' chuyển sang giai đoạn tiếp theo của quy trình làm việc."
+  },
+  {
+    "JP": "ボタンのアニメーションは、GPUアクセラレーションを利用しています。",
+    "VI": "Hiệu ứng chuyển động của button sử dụng tăng tốc GPU."
+  },
+  {
+    "JP": "「編集」ボタンは、データエントリーを有効にします。",
+    "VI": "Button 'Chỉnh sửa' kích hoạt nhập dữ liệu."
+  },
+  {
+    "JP": "ボタンのホバーエフェクトは、ユーザーエンゲージメントを高めます。",
+    "VI": "Hiệu ứng di chuột của button tăng cường sự tương tác của người dùng."
+  },
+  {
+    "JP": "「ダウンロード」ボタンは、複数のファイル形式をサポートします。",
+    "VI": "Button 'Tải xuống' hỗ trợ nhiều định dạng tệp."
+  },
+  {
+    "JP": "ボタンの配置は、ユーザーインターフェースの直感性を向上させます。",
+    "VI": "Vị trí của button cải thiện tính trực quan của giao diện người dùng."
+  },
+  {
+    "JP": "「リセット」ボタンは、フォームの状態を初期化します。",
+    "VI": "Button 'Đặt lại' khởi tạo lại trạng thái của biểu mẫu."
+  },
+  {
+    "JP": "ボタンのクリックは、リアルタイム通知をトリガーします。",
+    "VI": "Hành động nhấp vào button kích hoạt thông báo thời gian thực."
+  },
+  {
+    "JP": "「共有」ボタンは、URLをクリップボードにコピーします。",
+    "VI": "Button 'Chia sẻ' sao chép URL vào bộ nhớ đệm."
+  },
+  {
+    "JP": "ボタンの状態は、GraphQLサブスクリプションで更新されます。",
+    "VI": "Trạng thái của button được cập nhật bằng đăng ký GraphQL."
+  },
+  {
+    "JP": "「確認」ボタンは、トランザクションを確定します。",
+    "VI": "Button 'Xác nhận' hoàn tất giao dịch."
+  },
+  {
+    "JP": "ボタンのデザインは、ミニマリストスタイルを採用しています。",
+    "VI": "Thiết kế của button sử dụng phong cách tối giản."
+  },
+  {
+    "JP": "「停止」ボタンは、ストリーミングプロセスを中断します。",
+    "VI": "Button 'Dừng' tạm dừng quá trình phát trực tuyến."
+  },
+  {
+    "JP": "ボタンのクリックは、ユーザーセッションを更新します。",
+    "VI": "Hành động nhấp vào button cập nhật phiên người dùng."
+  },
+  {
+    "JP": "「新規作成」ボタンは、新しいエントリをデータベースに追加します。",
+    "VI": "Button 'Tạo mới' thêm một mục mới vào cơ sở dữ liệu."
+  },
+  {
+    "JP": "ボタンのフォーカス状態は、アクセシビリティテストで検証されています。",
+    "VI": "Trạng thái focus của button được kiểm chứng qua thử nghiệm khả năng tiếp cận."
+  },
+  {
+    "JP": "「インストール」ボタンは、依存関係のセットアップを開始します。",
+    "VI": "Button 'Cài đặt' bắt đầu thiết lập các phụ thuộc."
+  },
+  {
+    "JP": "ボタンのラベルは、ユーザーのフィードバックに基づいて改善されました。",
+    "VI": "Nhãn của button được cải thiện dựa trên phản hồi của người dùng."
+  },
+  {
+    "JP": "「コピー」ボタンは、コードスニペットをクリップボードに保存します。",
+    "VI": "Button 'Sao chép' lưu đoạn mã vào bộ nhớ đệm."
   }
 ]

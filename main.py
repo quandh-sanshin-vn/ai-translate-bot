@@ -1,5 +1,5 @@
 from flask import Flask, request, jsonify
-from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
+from transformers import AutoTokenizer, AutoModelForCausalLM
 import torch
 import gspread
 from google.oauth2.service_account import Credentials
@@ -13,13 +13,15 @@ app = Flask(__name__)
 CREDENTIALS_FILE = 'test-training-data-245841565d66.json'
 SPREADSHEET_ID = '1spg80mi-dbMZX_97DJrv2PQnA_f7pr1Elprvn3CP9WU'
 SHEET_NAME = 'LOG_COMMON'
-MODEL_NAME = "facebook/nllb-200-1.3B"
+# MODEL_NAME = "meta-llama/Llama-3.2-3B-Instruct"
+MODEL_NAME = "mistralai/Mistral-7B-Instruct-v0.3"
 
 # Load model and tokenizer
 tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME, token=True)
-model = AutoModelForSeq2SeqLM.from_pretrained(MODEL_NAME, torch_dtype=torch.float16)
+model = AutoModelForCausalLM.from_pretrained(MODEL_NAME, torch_dtype=torch.float16)
 
-# Set device
+if tokenizer.pad_token is None:
+    tokenizer.pad_token = tokenizer.eos_token
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 model.to(device)
 
